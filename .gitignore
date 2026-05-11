@@ -1,0 +1,84 @@
+# Local environments and dependency caches
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE, editor, and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Jupyter runtime files
+.ipynb_checkpoints/
+
+# Logs, temp files, and build artifacts
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+~$*
+build/
+dist/
+*.egg-info/
+
+# Raw data and serialized experiment artifacts
+*.bin
+*.csv
+*.mat
+*.xlsx
+*.xls
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.sav
+*.parquet
+*.feather
+*.dat
+
+# Generated figures, reports, and paper drafts
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.opju
+
+# Training/runtime output directories
+catboost_info/
+events.out.tfevents*
+runs/
+checkpoints/
+outputs/
+
+# Data is kept locally; only documentation and curated samples are versioned.
+data/*
+!data/README.md
+!data/samples/
+!data/samples/**
+
+# Result directories are kept for local outputs only.
+results/*
+!results/.gitkeep
